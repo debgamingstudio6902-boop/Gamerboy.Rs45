@@ -1,0 +1,2339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+<title>IBD3D Cheat Codes 2026</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#121212;
+    color:#fff;
+    font-family:'Segoe UI',Tahoma,Arial,sans-serif;
+    padding-bottom:60px;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+    background:linear-gradient(135deg,#b71c1c,#880e4f);
+    padding:20px 15px;
+    text-align:center;
+    border-bottom:3px solid #ffc107;
+    box-shadow:0 4px 15px rgba(0,0,0,.5);
+}
+
+.dev-name{
+    font-size:1.35rem;
+    font-weight:800;
+    color:#ffeb3b;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:6px;
+}
+
+.app-title{
+    font-size:1.05rem;
+    color:#fff;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.app-links{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+}
+
+.app-links a{
+    padding:9px 14px;
+    background:#fff;
+    color:#b71c1c;
+    text-decoration:none;
+    border-radius:20px;
+    font-size:.78rem;
+    font-weight:800;
+    border:2px solid transparent;
+    transition:.2s;
+}
+
+.app-links a:active{
+    transform:scale(.94);
+}
+
+.app-links a:hover{
+    background:#ffeb3b;
+    transform:translateY(-2px);
+}
+
+/* ================= NAV ================= */
+
+.nav-scroll{
+    overflow-x:auto;
+    background:#1c1c1c;
+    padding:10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 8px rgba(0,0,0,.6);
+}
+
+.nav-scroll::-webkit-scrollbar{
+    height:3px;
+}
+
+.nav-container{
+    display:flex;
+    gap:8px;
+    min-width:max-content;
+}
+
+.nav-btn{
+    background:transparent;
+    border:1px solid #555;
+    color:#ddd;
+    padding:9px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:800;
+    font-size:.82rem;
+    transition:.2s;
+    white-space:nowrap;
+}
+
+.nav-btn:active{
+    transform:scale(.92);
+}
+
+.nav-btn.active{
+    background:#d32f2f;
+    border-color:#ff5252;
+    color:#fff;
+    box-shadow:0 0 10px rgba(211,47,47,.4);
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+    max-width:850px;
+    margin:20px auto;
+    padding:0 14px;
+}
+
+/* ================= PAGE TITLE ================= */
+
+.page-title{
+    text-align:center;
+    margin-bottom:18px;
+    font-size:1.25rem;
+    color:#ffeb3b;
+}
+
+.page-count{
+    text-align:center;
+    color:#aaa;
+    font-size:.8rem;
+    margin-top:-10px;
+    margin-bottom:15px;
+}
+
+/* ================= CHEAT CARD ================= */
+
+.cheat-card{
+    background:#252525;
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    border-left:5px solid #d32f2f;
+    box-shadow:0 3px 8px rgba(0,0,0,.35);
+    animation:fadeIn .3s ease;
+}
+
+.cheat-info{
+    min-width:0;
+    flex:1;
+}
+
+.cheat-name{
+    font-size:1rem;
+    font-weight:700;
+    word-break:break-word;
+}
+
+.cheat-category{
+    color:#999;
+    font-size:.72rem;
+    margin-top:4px;
+}
+
+.cheat-code{
+    flex-shrink:0;
+    font-size:1.15rem;
+    font-weight:900;
+    color:#ffeb3b;
+    background:#333;
+    padding:7px 11px;
+    border-radius:7px;
+    letter-spacing:1px;
+    word-break:break-all;
+    text-align:center;
+    max-width:45%;
+}
+
+/* ================= HOME CATEGORY BLOCK ================= */
+
+.home-section{
+    margin-bottom:24px;
+}
+
+.home-section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1f1f1f;
+    border:1px solid #444;
+    border-left:5px solid #ff9800;
+    border-radius:9px;
+    padding:12px;
+    margin-bottom:10px;
+}
+
+.home-section-title span:first-child{
+    font-size:1rem;
+    font-weight:800;
+}
+
+.home-section-title span:last-child{
+    color:#aaa;
+    font-size:.75rem;
+}
+
+.view-category-btn{
+    background:transparent;
+    border:1px solid #ff9800;
+    color:#ff9800;
+    padding:6px 10px;
+    border-radius:7px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.view-category-btn:active{
+    transform:scale(.92);
+}
+
+/* ================= HOME LIST ================= */
+
+.home-code-list{
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+}
+
+.home-code-item{
+    background:#252525;
+    border:1px solid #333;
+    border-left:4px solid #d32f2f;
+    border-radius:8px;
+    padding:11px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+}
+
+.home-code-name{
+    font-size:.92rem;
+    font-weight:600;
+    flex:1;
+    word-break:break-word;
+}
+
+.home-code-value{
+    background:#111;
+    color:#ffeb3b;
+    border:1px solid #555;
+    border-radius:6px;
+    padding:5px 8px;
+    font-size:.85rem;
+    font-weight:900;
+    max-width:48%;
+    word-break:break-all;
+    text-align:right;
+}
+
+/* ================= PLUGIN ================= */
+
+.plugin-card{
+    background:#252525;
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:9px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    border-left:5px solid #17a2b8;
+    box-shadow:0 2px 7px rgba(0,0,0,.35);
+    animation:fadeIn .3s ease;
+}
+
+.plugin-name{
+    font-size:1rem;
+    font-weight:700;
+    word-break:break-word;
+}
+
+.copy-btn{
+    flex-shrink:0;
+    background:transparent;
+    border:2px solid #17a2b8;
+    color:#17a2b8;
+    padding:8px 13px;
+    border-radius:25px;
+    font-weight:800;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.copy-btn:hover{
+    background:#17a2b8;
+    color:#fff;
+    box-shadow:0 0 12px rgba(23,162,184,.4);
+}
+
+.copy-btn:active{
+    transform:scale(.90);
+    background:#17a2b8;
+    color:#fff;
+}
+
+/* ================= TOAST ================= */
+
+.toast-container{
+    position:fixed;
+    left:50%;
+    bottom:22px;
+    transform:translateX(-50%);
+    z-index:99999;
+    width:calc(100% - 28px);
+    max-width:430px;
+    pointer-events:none;
+}
+
+.toast{
+    background:rgba(20,20,20,.96);
+    border:1px solid #17a2b8;
+    border-left:5px solid #00e5ff;
+    border-radius:13px;
+    padding:13px 15px;
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.65),
+        0 0 18px rgba(0,229,255,.18);
+
+    display:flex;
+    align-items:center;
+    gap:11px;
+
+    opacity:0;
+    transform:translateY(25px) scale(.96);
+    transition:
+        opacity .3s ease,
+        transform .3s ease;
+}
+
+.toast.show{
+    opacity:1;
+    transform:translateY(0) scale(1);
+}
+
+.toast-icon{
+    width:38px;
+    height:38px;
+    flex-shrink:0;
+    border-radius:50%;
+    background:#17a2b8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    box-shadow:0 0 14px rgba(23,162,184,.5);
+}
+
+.toast-content{
+    min-width:0;
+}
+
+.toast-title{
+    color:#00e5ff;
+    font-size:.95rem;
+    font-weight:900;
+    margin-bottom:3px;
+}
+
+.toast-message{
+    color:#ddd;
+    font-size:.78rem;
+    line-height:1.35;
+    word-break:break-word;
+}
+
+.toast-progress{
+    position:absolute;
+    left:0;
+    bottom:0;
+    height:3px;
+    width:100%;
+    background:#00e5ff;
+    border-radius:0 0 13px 13px;
+    transform-origin:left;
+}
+
+.toast.show .toast-progress{
+    animation:toastProgress 3.5s linear forwards;
+}
+
+@keyframes toastProgress{
+    from{
+        transform:scaleX(1);
+    }
+    to{
+        transform:scaleX(0);
+    }
+}
+
+/* ================= RGS MENU ================= */
+
+.rgsmenu-link{
+    display:block;
+    background:#252525;
+    padding:15px;
+    margin-bottom:10px;
+    color:white;
+    border-radius:9px;
+    border-left:5px solid #ff9800;
+    box-shadow:0 2px 7px rgba(0,0,0,.35);
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:10px;
+    background:#ff9800;
+    color:#000;
+    padding:9px 15px;
+    border-radius:7px;
+    font-weight:800;
+    text-decoration:none;
+    transition:.2s;
+}
+
+.download-btn:active{
+    transform:scale(.94);
+}
+
+/* ================= ABOUT ================= */
+
+.about-link{
+    display:block;
+    background:#333;
+    padding:15px;
+    margin-bottom:10px;
+    text-decoration:none;
+    color:white;
+    border-radius:8px;
+    border-left:5px solid #2196f3;
+    word-break:break-word;
+}
+
+/* ================= NEW UPDATES ================= */
+
+.update-card{
+    background:#202020;
+    border:1px solid #3d3d3d;
+    border-left:5px solid #00e5ff;
+    border-radius:12px;
+    overflow:hidden;
+    margin-bottom:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.35);
+    animation:fadeIn .35s ease;
+}
+
+.update-image{
+    width:100%;
+    height:auto;
+    max-height:500px;
+    object-fit:cover;
+    display:block;
+    background:#111;
+}
+
+.update-content{
+    padding:15px;
+}
+
+.update-title{
+    color:#00e5ff;
+    font-size:1.15rem;
+    font-weight:800;
+    margin-bottom:9px;
+    line-height:1.35;
+}
+
+.update-description{
+    color:#ddd;
+    font-size:.93rem;
+    line-height:1.55;
+    white-space:pre-wrap;
+    word-break:break-word;
+}
+
+.update-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+    margin-top:14px;
+}
+
+.update-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    padding:9px 14px;
+    border-radius:8px;
+    font-weight:800;
+    border:1px solid #555;
+    transition:.2s;
+}
+
+.update-btn:active{
+    transform:scale(.93);
+}
+
+.open-btn{
+    background:#2196f3;
+    color:#fff;
+    border-color:#2196f3;
+}
+
+.video-btn{
+    background:#ff1744;
+    color:#fff;
+    border-color:#ff1744;
+}
+
+/* ================= EMPTY / LOADING ================= */
+
+.loading{
+    text-align:center;
+    color:#888;
+    margin-top:50px;
+    padding:25px;
+}
+
+.spinner{
+    width:35px;
+    height:35px;
+    border:3px solid #444;
+    border-top-color:#ffeb3b;
+    border-radius:50%;
+    animation:spin .8s linear infinite;
+    margin:0 auto 12px;
+}
+
+.empty{
+    text-align:center;
+    color:#888;
+    background:#202020;
+    padding:25px;
+    border-radius:10px;
+    border:1px solid #333;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+    text-align:center;
+    color:#777;
+    font-size:.75rem;
+    margin-top:35px;
+    padding:15px;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(8px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+    .header{
+        padding:17px 10px;
+    }
+
+    .dev-name{
+        font-size:1.15rem;
+    }
+
+    .app-title{
+        font-size:.92rem;
+    }
+
+    .container{
+        padding:0 10px;
+    }
+
+    .cheat-card{
+        padding:12px;
+    }
+
+    .cheat-name{
+        font-size:.92rem;
+    }
+
+    .cheat-code{
+        font-size:1rem;
+        max-width:42%;
+    }
+
+    .home-code-item{
+        padding:9px;
+    }
+
+    .home-code-name{
+        font-size:.85rem;
+    }
+
+    .home-code-value{
+        font-size:.78rem;
+    }
+
+    .plugin-card{
+        align-items:flex-start;
+    }
+
+    .plugin-name{
+        font-size:.9rem;
+    }
+
+    .copy-btn{
+        padding:7px 10px;
+        font-size:.72rem;
+    }
+
+    .update-image{
+        max-height:380px;
+    }
+
+    .toast-container{
+        bottom:15px;
+        width:calc(100% - 20px);
+    }
+
+    .toast{
+        padding:12px;
+    }
+
+    .toast-title{
+        font-size:.88rem;
+    }
+
+    .toast-message{
+        font-size:.74rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<div class="header">
+
+    <div class="dev-name" id="displayDevName">
+        LOADING...
+    </div>
+
+    <div class="app-title" id="displayAppTitle">
+    </div>
+
+    <div class="app-links" id="headerLinks"></div>
+
+</div>
+
+
+<!-- ================= NAVIGATION ================= -->
+
+<div class="nav-scroll">
+
+    <div class="nav-container">
+
+        <button onclick="showCategory('home')" class="nav-btn active" id="btn-home">
+            🏠 HOME
+        </button>
+
+        <button onclick="showCategory('cars')" class="nav-btn" id="btn-cars">
+            🚗 CARS
+        </button>
+
+        <button onclick="showCategory('bikes')" class="nav-btn" id="btn-bikes">
+            🏍️ BIKES
+        </button>
+
+        <button onclick="showCategory('rgs')" class="nav-btn" id="btn-rgs">
+            📱 RGS TOOL
+        </button>
+
+        <button onclick="showCategory('rgsmenu')" class="nav-btn" id="btn-rgsmenu">
+            📥 RGS MENU
+        </button>
+
+        <button onclick="showCategory('animals')" class="nav-btn" id="btn-animals">
+            🦖 ANIMALS
+        </button>
+
+        <button onclick="showCategory('planes')" class="nav-btn" id="btn-planes">
+            ✈️ VEHICLES
+        </button>
+
+        <button onclick="showCategory('dial')" class="nav-btn" id="btn-dial">
+            ☎️ DIAL CALL
+        </button>
+
+        <button onclick="showCategory('plugin')" class="nav-btn" id="btn-plugin">
+            🔌 PLUGIN
+        </button>
+
+        <button onclick="showCategory('newUpdates')" class="nav-btn" id="btn-newUpdates">
+            🆕 NEW UPDATE
+        </button>
+
+        <button onclick="showCategory('about')" class="nav-btn" id="btn-about">
+            ℹ️ ABOUT
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CONTENT ================= -->
+
+<div class="container" id="contentArea">
+
+    <div class="loading">
+
+        <div class="spinner"></div>
+
+        Loading...
+
+    </div>
+
+</div>
+
+
+<div class="footer">
+    © 2026 Gamerboy.Rs45 — IBD3D Cheat Codes
+</div>
+
+
+<!-- ================= TOAST CONTAINER ================= -->
+
+<div class="toast-container" id="toastContainer"></div>
+
+
+<!-- ================= FIREBASE ================= -->
+
+<script type="module">
+
+import {
+    initializeApp
+} from "https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js";
+
+import {
+    getDatabase,
+    ref,
+    onValue
+} from "https://www.gstatic.com/firebasejs/9.6.1/firebase-database.js";
+
+
+/* =====================================================
+   FIREBASE CONFIG
+===================================================== */
+
+const firebaseConfig = {
+
+    apiKey:
+        "AIzaSyB6HtQ3tOexgyfI5KKINWRMX9u2ToeETLE",
+
+    authDomain:
+        "ibd3d-all-cheat-codes.firebaseapp.com",
+
+    databaseURL:
+        "https://ibd3d-all-cheat-codes-default-rtdb.firebaseio.com",
+
+    projectId:
+        "ibd3d-all-cheat-codes",
+
+    storageBucket:
+        "ibd3d-all-cheat-codes.firebasestorage.app",
+
+    messagingSenderId:
+        "331126262768",
+
+    appId:
+        "1:331126262768:web:fe6a7547e7514dcf556b35"
+};
+
+
+const app = initializeApp(firebaseConfig);
+
+const db = getDatabase(app);
+
+
+/* =====================================================
+   CATEGORY INFORMATION
+===================================================== */
+
+const categories = {
+
+    cars:{
+        title:"🚗 CARS CHEAT CODES",
+        color:"#d32f2f"
+    },
+
+    bikes:{
+        title:"🏍️ BIKES CHEAT CODES",
+        color:"#d32f2f"
+    },
+
+    rgs:{
+        title:"📱 RGS TOOL CODES",
+        color:"#9c27b0"
+    },
+
+    animals:{
+        title:"🦖 ANIMAL CHEAT CODES",
+        color:"#4caf50"
+    },
+
+    planes:{
+        title:"✈️ PLANES & VEHICLES",
+        color:"#2196f3"
+    },
+
+    dial:{
+        title:"☎️ DIAL CALL / PHONE CODES",
+        color:"#ff9800"
+    }
+
+};
+
+
+/* =====================================================
+   SAFE HTML
+===================================================== */
+
+function escapeHTML(value){
+
+    if(value === null || value === undefined){
+        return "";
+    }
+
+    return String(value)
+        .replace(/&/g,"&amp;")
+        .replace(/</g,"&lt;")
+        .replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;")
+        .replace(/'/g,"&#039;");
+
+}
+
+
+/* =====================================================
+   SAFE URL
+===================================================== */
+
+function safeURL(url){
+
+    if(!url){
+        return "";
+    }
+
+    const value = String(url).trim();
+
+    if(
+        value.startsWith("https://") ||
+        value.startsWith("http://")
+    ){
+        return value;
+    }
+
+    return "";
+
+}
+
+
+/* =====================================================
+   TOAST FUNCTION
+===================================================== */
+
+let toastTimer = null;
+
+function showToast(){
+
+    const container =
+        document.getElementById("toastContainer");
+
+    clearTimeout(toastTimer);
+
+    container.innerHTML = `
+
+        <div class="toast" id="copyToast">
+
+            <div class="toast-icon">
+                ✓
+            </div>
+
+            <div class="toast-content">
+
+                <div class="toast-title">
+                    MOD Copied!
+                </div>
+
+                <div class="toast-message">
+                    Open Indian Bike Driving 3D →
+                    Go To The Internet / Paste
+                </div>
+
+            </div>
+
+            <div class="toast-progress"></div>
+
+        </div>
+
+    `;
+
+    const toast =
+        document.getElementById("copyToast");
+
+    requestAnimationFrame(()=>{
+        toast.classList.add("show");
+    });
+
+    toastTimer = setTimeout(()=>{
+
+        toast.classList.remove("show");
+
+        setTimeout(()=>{
+            container.innerHTML = "";
+        },300);
+
+    },3500);
+
+}
+
+
+/* =====================================================
+   LOAD HEADER SETTINGS
+===================================================== */
+
+onValue(ref(db,"settings"),(snap)=>{
+
+    const data = snap.val();
+
+    if(!data){
+        return;
+    }
+
+    document.getElementById("displayDevName").innerText =
+        "My Name:- " +
+        (data.devName || "GAMERBOY.RS45");
+
+    document.getElementById("displayAppTitle").innerText =
+        data.titleName ||
+        "INDIAN BIKE DRIVING 3D CHEAT CODES 2026";
+
+
+    const gameLink = safeURL(data.gameLink);
+    const appLink = safeURL(data.appLink);
+    const ytLink = safeURL(data.ytLink);
+
+
+    let links = "";
+
+
+    if(gameLink){
+
+        links += `
+
+            <a href="${escapeHTML(gameLink)}"
+               target="_blank"
+               rel="noopener">
+
+               🎮 GAME LINK
+
+            </a>
+
+        `;
+
+    }
+
+
+    if(appLink){
+
+        links += `
+
+            <a href="${escapeHTML(appLink)}"
+               target="_blank"
+               rel="noopener">
+
+               📱 PLUGIN APP
+
+            </a>
+
+        `;
+
+    }
+
+
+    if(ytLink){
+
+        links += `
+
+            <a href="${escapeHTML(ytLink)}"
+               target="_blank"
+               rel="noopener">
+
+               ▶️ YOUTUBE
+
+            </a>
+
+        `;
+
+    }
+
+
+    document.getElementById("headerLinks").innerHTML = links;
+
+});
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+window.showCategory = function(cat){
+
+    document
+        .querySelectorAll(".nav-btn")
+        .forEach(btn=>{
+
+            btn.classList.remove("active");
+
+        });
+
+
+    const activeButton =
+        document.getElementById("btn-" + cat);
+
+    if(activeButton){
+
+        activeButton.classList.add("active");
+
+    }
+
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    content.innerHTML = `
+
+        <div class="loading">
+
+            <div class="spinner"></div>
+
+            Loading...
+
+        </div>
+
+    `;
+
+
+    if(cat === "home"){
+
+        loadHome();
+
+    }
+
+    else if(cat === "newUpdates"){
+
+        loadNewUpdates();
+
+    }
+
+    else if(cat === "rgsmenu"){
+
+        loadRgsMenu();
+
+    }
+
+    else if(cat === "plugin"){
+
+        loadPlugins();
+
+    }
+
+    else if(cat === "about"){
+
+        loadAbout();
+
+    }
+
+    else{
+
+        loadCodes(cat);
+
+    }
+
+};
+
+
+/* =====================================================
+   HOME PAGE
+===================================================== */
+
+function loadHome(){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    content.innerHTML = `
+
+        <h2 class="page-title">
+
+            🏠 IBD3D CHEAT CODES 2026
+
+        </h2>
+
+        <div class="loading">
+
+            <div class="spinner"></div>
+
+            Loading All Data...
+
+        </div>
+
+    `;
+
+
+    const categoryData = {};
+
+    const categoryNames =
+        Object.keys(categories);
+
+    let loaded = 0;
+
+
+    categoryNames.forEach(cat=>{
+
+        onValue(
+
+            ref(db,cat),
+
+            snap=>{
+
+                categoryData[cat] =
+                    snap.val() || {};
+
+                loaded++;
+
+                if(loaded >= categoryNames.length){
+
+                    renderHome(
+                        categoryData
+                    );
+
+                }
+
+            },
+
+            {
+                onlyOnce:true
+            }
+
+        );
+
+    });
+
+}
+
+
+/* =====================================================
+   RENDER HOME
+===================================================== */
+
+function renderHome(data){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    let html = `
+
+        <h2 class="page-title">
+
+            🏠 ALL SHORTCUTS & CODES
+
+        </h2>
+
+        <p class="page-count">
+
+            All available cheat-code data
+
+        </p>
+
+    `;
+
+
+    let total = 0;
+
+
+    Object.keys(categories).forEach(cat=>{
+
+        const items =
+            data[cat] || {};
+
+        const entries =
+            Object.entries(items);
+
+
+        if(entries.length === 0){
+            return;
+        }
+
+
+        total += entries.length;
+
+
+        html += `
+
+            <div class="home-section">
+
+                <div class="home-section-title"
+                     style="border-left-color:${categories[cat].color}">
+
+                    <span>
+                        ${categories[cat].title}
+                    </span>
+
+                    <span>
+                        ${entries.length} Codes
+                    </span>
+
+                </div>
+
+                <div class="home-code-list">
+
+        `;
+
+
+        entries.forEach(([key,item])=>{
+
+            if(!item){
+                return;
+            }
+
+
+            html += `
+
+                <div class="home-code-item">
+
+                    <div class="home-code-name">
+
+                        ${escapeHTML(
+                            item.name || "Unnamed"
+                        )}
+
+                    </div>
+
+                    <div class="home-code-value">
+
+                        ${escapeHTML(
+                            item.code || ""
+                        )}
+
+                    </div>
+
+                </div>
+
+            `;
+
+        });
+
+
+        html += `
+
+                </div>
+
+                <button
+                    class="view-category-btn"
+                    style="margin-top:9px"
+                    onclick="showCategory('${cat}')">
+
+                    OPEN ${cat.toUpperCase()} →
+
+                </button>
+
+            </div>
+
+        `;
+
+    });
+
+
+    if(total === 0){
+
+        html += `
+
+            <div class="empty">
+
+                No cheat codes found.
+
+            </div>
+
+        `;
+
+    }
+
+
+    onValue(
+
+        ref(db,"newUpdates"),
+
+        snap=>{
+
+            const updates =
+                snap.val() || {};
+
+            const entries =
+                Object.entries(updates);
+
+
+            if(entries.length){
+
+                let updateHTML = `
+
+                    <div class="home-section">
+
+                        <div class="home-section-title"
+                             style="border-left-color:#00e5ff">
+
+                            <span>
+                                🆕 NEW UPDATES
+                            </span>
+
+                            <span>
+                                ${entries.length} Updates
+                            </span>
+
+                        </div>
+
+                `;
+
+
+                entries.forEach(([key,item])=>{
+
+                    updateHTML += `
+
+                        <div class="home-code-item"
+                             style="border-left-color:#00e5ff">
+
+                            <div class="home-code-name">
+
+                                ${escapeHTML(
+                                    item.title ||
+                                    item.name ||
+                                    "New Update"
+                                )}
+
+                            </div>
+
+                            <div
+                                class="home-code-value"
+                                style="color:#00e5ff">
+
+                                UPDATE
+
+                            </div>
+
+                        </div>
+
+                    `;
+
+                });
+
+
+                updateHTML += `
+
+                        <button
+                            class="view-category-btn"
+                            style="
+                                margin-top:9px;
+                                border-color:#00e5ff;
+                                color:#00e5ff;
+                            "
+                            onclick="showCategory('newUpdates')">
+
+                            OPEN NEW UPDATES →
+
+                        </button>
+
+                    </div>
+
+                `;
+
+
+                content.insertAdjacentHTML(
+                    "beforeend",
+                    updateHTML
+                );
+
+            }
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+
+    content.innerHTML = html;
+
+}
+
+
+/* =====================================================
+   NORMAL CHEAT CODE CATEGORY
+===================================================== */
+
+function loadCodes(cat){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    const info =
+        categories[cat];
+
+
+    onValue(
+
+        ref(db,cat),
+
+        snap=>{
+
+            const data =
+                snap.val();
+
+
+            let html = `
+
+                <h2
+                    class="page-title"
+                    style="color:${info.color}">
+
+                    ${info.title}
+
+                </h2>
+
+            `;
+
+
+            if(!snap.exists()){
+
+                html += `
+
+                    <div class="empty">
+
+                        No codes found yet.
+
+                    </div>
+
+                `;
+
+                content.innerHTML = html;
+
+                return;
+
+            }
+
+
+            const entries =
+                Object.entries(data);
+
+
+            html += `
+
+                <div class="page-count">
+
+                    ${entries.length} items available
+
+                </div>
+
+            `;
+
+
+            entries.forEach(([key,item])=>{
+
+                html += `
+
+                    <div
+                        class="cheat-card"
+                        style="
+                            border-left-color:${info.color}
+                        ">
+
+                        <div class="cheat-info">
+
+                            <div class="cheat-name">
+
+                                ${escapeHTML(
+                                    item.name ||
+                                    "Unnamed"
+                                )}
+
+                            </div>
+
+                            <div class="cheat-category">
+
+                                ${cat.toUpperCase()}
+
+                            </div>
+
+                        </div>
+
+                        <div class="cheat-code">
+
+                            ${escapeHTML(
+                                item.code || ""
+                            )}
+
+                        </div>
+
+                    </div>
+
+                `;
+
+            });
+
+
+            content.innerHTML = html;
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+}
+
+
+/* =====================================================
+   RGS MENU
+===================================================== */
+
+function loadRgsMenu(){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    onValue(
+
+        ref(db,"rgsmenu"),
+
+        snap=>{
+
+            let html = `
+
+                <h2
+                    class="page-title"
+                    style="color:#ff9800">
+
+                    📥 RGS MENU - CHARACTER FILES
+
+                </h2>
+
+            `;
+
+
+            if(!snap.exists()){
+
+                html += `
+
+                    <div class="empty">
+
+                        No character files found.
+
+                    </div>
+
+                `;
+
+                content.innerHTML = html;
+
+                return;
+
+            }
+
+
+            snap.forEach(child=>{
+
+                const item =
+                    child.val() || {};
+
+                const url =
+                    safeURL(item.url);
+
+
+                html += `
+
+                    <div class="rgsmenu-link">
+
+                        <strong>
+
+                            ${escapeHTML(
+                                item.name ||
+                                "Character"
+                            )}
+
+                        </strong>
+
+                        <br>
+
+                        ${
+                            url
+                            ?
+
+                            `
+
+                            <a
+                                href="${escapeHTML(url)}"
+                                class="download-btn"
+                                target="_blank"
+                                rel="noopener">
+
+                                📥 DOWNLOAD
+
+                            </a>
+
+                            `
+
+                            :
+
+                            `
+
+                            <span
+                                style="
+                                    display:inline-block;
+                                    margin-top:10px;
+                                    color:#888;
+                                ">
+
+                                No download link
+
+                            </span>
+
+                            `
+                        }
+
+                    </div>
+
+                `;
+
+            });
+
+
+            content.innerHTML = html;
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+}
+
+
+/* =====================================================
+   PLUGINS
+===================================================== */
+
+function loadPlugins(){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    onValue(
+
+        ref(db,"plugin"),
+
+        snap=>{
+
+            let html = `
+
+                <h2
+                    class="page-title"
+                    style="color:#17a2b8">
+
+                    🔌 PLUGIN OPTIONS
+
+                </h2>
+
+            `;
+
+
+            if(!snap.exists()){
+
+                html += `
+
+                    <div class="empty">
+
+                        No plugin items found.
+
+                    </div>
+
+                `;
+
+                content.innerHTML = html;
+
+                return;
+
+            }
+
+
+            snap.forEach(child=>{
+
+                const item =
+                    child.val() || {};
+
+                const link =
+                    safeURL(item.link);
+
+
+                html += `
+
+                    <div class="plugin-card">
+
+                        <span class="plugin-name">
+
+                            ${escapeHTML(
+                                item.name ||
+                                "Plugin"
+                            )}
+
+                        </span>
+
+
+                        ${
+                            link
+
+                            ?
+
+                            `
+
+                            <button
+                                class="copy-btn"
+                                data-link="${escapeHTML(link)}">
+
+                                COPY LINK
+
+                            </button>
+
+                            `
+
+                            :
+
+                            `
+
+                            <span style="color:#777">
+
+                                No Link
+
+                            </span>
+
+                            `
+                        }
+
+                    </div>
+
+                `;
+
+            });
+
+
+            content.innerHTML = html;
+
+
+            /* =========================================
+               COPY BUTTON
+            ========================================= */
+
+            document
+                .querySelectorAll(".copy-btn")
+                .forEach(btn=>{
+
+                    btn.addEventListener(
+
+                        "click",
+
+                        async()=>{
+
+                            const link =
+                                btn.dataset.link;
+
+
+                            const oldText =
+                                btn.innerText;
+
+
+                            try{
+
+                                await navigator
+                                    .clipboard
+                                    .writeText(link);
+
+
+                                btn.innerText =
+                                    "COPIED!";
+
+
+                                btn.style.background =
+                                    "#17a2b8";
+
+                                btn.style.color =
+                                    "#fff";
+
+
+                                showToast();
+
+
+                                setTimeout(()=>{
+
+                                    btn.innerText =
+                                        oldText;
+
+                                    btn.style.background =
+                                        "transparent";
+
+                                    btn.style.color =
+                                        "#17a2b8";
+
+                                },1500);
+
+
+                            }
+
+                            catch(error){
+
+                                /*
+                                   Fallback for browsers
+                                   where Clipboard API
+                                   is unavailable.
+                                */
+
+                                const temp =
+                                    document.createElement(
+                                        "textarea"
+                                    );
+
+
+                                temp.value = link;
+
+                                temp.style.position =
+                                    "fixed";
+
+                                temp.style.opacity =
+                                    "0";
+
+                                document.body
+                                    .appendChild(temp);
+
+
+                                temp.select();
+
+
+                                try{
+
+                                    document.execCommand(
+                                        "copy"
+                                    );
+
+
+                                    btn.innerText =
+                                        "COPIED!";
+
+
+                                    btn.style.background =
+                                        "#17a2b8";
+
+                                    btn.style.color =
+                                        "#fff";
+
+
+                                    showToast();
+
+
+                                    setTimeout(()=>{
+
+                                        btn.innerText =
+                                            oldText;
+
+                                        btn.style.background =
+                                            "transparent";
+
+                                        btn.style.color =
+                                            "#17a2b8";
+
+                                    },1500);
+
+
+                                }
+
+                                catch(e){
+
+                                    alert(
+                                        "Copy failed. Please copy the link manually."
+                                    );
+
+                                }
+
+
+                                temp.remove();
+
+                            }
+
+                        }
+
+                    );
+
+                });
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+}
+
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+function loadAbout(){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    onValue(
+
+        ref(db,"aboutLinks"),
+
+        snap=>{
+
+            let html = `
+
+                <h2
+                    class="page-title"
+                    style="color:#2196f3">
+
+                    ℹ️ ABOUT & MORE
+
+                </h2>
+
+            `;
+
+
+            if(!snap.exists()){
+
+                html += `
+
+                    <div class="empty">
+
+                        No links found.
+
+                    </div>
+
+                `;
+
+                content.innerHTML = html;
+
+                return;
+
+            }
+
+
+            snap.forEach(child=>{
+
+                const item =
+                    child.val() || {};
+
+                const url =
+                    safeURL(item.url);
+
+
+                if(url){
+
+                    html += `
+
+                        <a
+                            href="${escapeHTML(url)}"
+                            class="about-link"
+                            target="_blank"
+                            rel="noopener">
+
+                            ${escapeHTML(
+                                item.title ||
+                                "Link"
+                            )}
+
+                            🔗
+
+                        </a>
+
+                    `;
+
+                }
+
+            });
+
+
+            content.innerHTML = html;
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+}
+
+
+/* =====================================================
+   NEW UPDATES
+===================================================== */
+
+function loadNewUpdates(){
+
+    const content =
+        document.getElementById("contentArea");
+
+
+    onValue(
+
+        ref(db,"newUpdates"),
+
+        snap=>{
+
+            let html = `
+
+                <h2
+                    class="page-title"
+                    style="color:#00e5ff">
+
+                    🆕 NEW UPDATES
+
+                </h2>
+
+            `;
+
+
+            if(!snap.exists()){
+
+                html += `
+
+                    <div class="empty">
+
+                        No new updates available yet.
+
+                    </div>
+
+                `;
+
+                content.innerHTML = html;
+
+                return;
+
+            }
+
+
+            const updates =
+                Object.entries(
+                    snap.val()
+                );
+
+
+            updates.sort((a,b)=>{
+
+                const ta =
+                    Number(
+                        a[1]?.timestamp || 0
+                    );
+
+                const tb =
+                    Number(
+                        b[1]?.timestamp || 0
+                    );
+
+                return tb - ta;
+
+            });
+
+
+            updates.forEach(([key,item])=>{
+
+                item = item || {};
+
+
+                const title =
+                    item.title ||
+                    item.name ||
+                    "New Update";
+
+
+                const description =
+                    item.description ||
+                    item.desc ||
+                    "";
+
+
+                const image =
+                    safeURL(
+
+                        item.image ||
+                        item.photo ||
+                        item.imageUrl ||
+                        item.thumbnail ||
+                        ""
+
+                    );
+
+
+                const video =
+                    safeURL(
+
+                        item.videoLink ||
+                        item.videoUrl ||
+                        item.youtube ||
+                        item.youtubeLink ||
+                        ""
+
+                    );
+
+
+                const openLink =
+                    safeURL(
+
+                        item.link ||
+                        item.openLink ||
+                        ""
+
+                    );
+
+
+                html += `
+
+                    <article class="update-card">
+
+                        ${
+                            image
+
+                            ?
+
+                            `
+
+                            <img
+                                class="update-image"
+                                src="${escapeHTML(image)}"
+                                alt="${escapeHTML(title)}"
+                                loading="lazy">
+
+                            `
+
+                            :
+
+                            ""
+                        }
+
+
+                        <div class="update-content">
+
+                            <div class="update-title">
+
+                                ${escapeHTML(title)}
+
+                            </div>
+
+
+                            ${
+                                description
+
+                                ?
+
+                                `
+
+                                <div
+                                    class="update-description">
+
+                                    ${escapeHTML(
+                                        description
+                                    )}
+
+                                </div>
+
+                                `
+
+                                :
+
+                                ""
+                            }
+
+
+                            <div class="update-actions">
+
+                                ${
+                                    openLink
+
+                                    ?
+
+                                    `
+
+                                    <a
+                                        class="update-btn open-btn"
+                                        href="${escapeHTML(openLink)}"
+                                        target="_blank"
+                                        rel="noopener">
+
+                                        🔗 OPEN
+
+                                    </a>
+
+                                    `
+
+                                    :
+
+                                    ""
+                                }
+
+
+                                ${
+                                    video
+
+                                    ?
+
+                                    `
+
+                                    <a
+                                        class="update-btn video-btn"
+                                        href="${escapeHTML(video)}"
+                                        target="_blank"
+                                        rel="noopener">
+
+                                        ▶️ WATCH VIDEO
+
+                                    </a>
+
+                                    `
+
+                                    :
+
+                                    ""
+                                }
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                `;
+
+            });
+
+
+            content.innerHTML = html;
+
+        },
+
+        {
+            onlyOnce:true
+        }
+
+    );
+
+}
+
+
+/* =====================================================
+   START HOME
+===================================================== */
+
+showCategory("home");
+
+</script>
+
+</body>
+</html>
